@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Light Controller</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>💡 Smart Light Controller</h1>
+
+    <!-- Controller Connection -->
+    <div class="panel">
+        <h2>Controller Connection</h2>
+
+        <div class="connection">
+            <input
+                type="text"
+                id="ip"
+                value="192.168.4.1"
+                placeholder="Controller IP"
+            >
+
+            <input
+                type="number"
+                id="port"
+                value="80"
+                placeholder="Port"
+            >
+
+            <button onclick="connectController()">
+                Connect
+            </button>
+        </div>
+
+        <div class="status" id="connectionStatus">
+            Not connected
+        </div>
+    </div>
+
+    <!-- Master Control -->
+    <div class="panel">
+        <h2>Master Control</h2>
+
+        <div class="master">
+            <button class="on" onclick="controlAll(true)">
+                ALL ON
+            </button>
+
+            <button class="off" onclick="controlAll(false)">
+                ALL OFF
+            </button>
+        </div>
+    </div>
+
+    <!-- Individual Lights -->
+    <div class="panel">
+        <h2>Available Lights</h2>
+
+        <div class="lights" id="lightsContainer">
+            Connect to controller to load lights.
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
